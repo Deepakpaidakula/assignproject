@@ -1,0 +1,6 @@
+{
+  "name": "Acme Intranet Hub",
+  "description": "A production-grade, AI-first Corporate Intranet Platform centered on collaboration, culture, and information visibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
